@@ -24,7 +24,7 @@ async function loadYoutubeVideos() {
     }
 
     container.innerHTML = `
-      <h2>은혜로운 기도원</h2>
+    
       <p>최신 설교 및 말씀 영상</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;">
         ${data.videos.filter(v => /^[A-Za-z0-9_-]{11}$/.test(v.id)).map(v => `
